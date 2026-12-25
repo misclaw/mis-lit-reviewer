@@ -1,10 +1,10 @@
 {
- "updated_at": "2026-12-24T15:18:46+00:00",
+ "updated_at": "2026-12-25T23:40:17+00:00",
  "last_run": {
-  "date": "2026-12-24",
-  "since": "2026-12-24T15:10:43+00:00",
-  "new_papers": 5,
-  "digest_sent": true
+  "date": "2026-12-25",
+  "since": "2026-12-25T15:15:25+00:00",
+  "new_papers": 0,
+  "digest_sent": false
  },
  "totals": {
   "corpus": 436802,
